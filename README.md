@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Anuvab Chanda**, a Computer Science / IT student interested in software engineering, programming and technology.
+Hello! I'm **Anuvab Chanda**, a Computer Science student interested in software engineering, programming and technology.
 
 I enjoy understanding how things work, solving programming problems and turning ideas into practical solutions.
 
